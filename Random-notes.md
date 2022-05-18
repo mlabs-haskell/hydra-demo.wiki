@@ -3,7 +3,7 @@
 ### Setting up
 Assume we have two Hydra Nodes listening on `127.0.0.1:4001` and `127.0.0.1:4002`.
 
-Navigate a web browser (tested in Google Chrome) to `about:blank`, open "Console" tab in the Developer Tools, and type the following code:
+Navigate a web browser (tested in Google Chrome) to <a href="about:blank" target="_blank">the blank page</a>, open "Console" tab in the Developer Tools, and type the following code:
 ```javascript
 function wsApiConnection(name, uri) {
     const ws = new WebSocket(uri);
