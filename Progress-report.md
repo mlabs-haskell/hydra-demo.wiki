@@ -1,5 +1,18 @@
 # May 2022
 
+## 01 - 06 - 2022
+
+Raw versions of `claim` and `bet` commands.
+
+Validator execution in the Head fails with a very terse error message:
+
+```
+CekError An error has occurred:  User error:
+The provided Plutus code called 'error'.
+```
+
+Is there a way to obtain output from `traceXxx` in on-chain code?
+
 ## 30 - 05 - 2022
 
 Add support for `Abort`, `Commit`, `Close`, and the new `Fanout` command.
