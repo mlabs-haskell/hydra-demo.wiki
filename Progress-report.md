@@ -1,5 +1,22 @@
 # May 2022
 
+## 30 - 05 - 2022
+
+Add support for `Abort`, `Commit`, `Close`, and the new `Fanout` command.
+`Close` (and `Fanout` after hydra-node update) started failing with
+
+```
+["fannedOutUtxoHash /= closedUtxoHash","PT5"]
+```
+
+It may have something to do with our privnet set-up - needs further investigation.
+
+Anyway we can now fully manage the Node's life-cycle from the CLI.
+
+## 27 - 05 - 2022
+
+Pair programming session to sketch the CLI to communicating with the Node WS API. At present it just dumps all the output from the Node and can issue the `Init` command.
+
 ## 25 - 05 - 2022
 
 Pair programming session to build tx with cardano-api
