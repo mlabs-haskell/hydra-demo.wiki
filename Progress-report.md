@@ -27,6 +27,8 @@ It may have something to do with our privnet set-up - needs further investigatio
 
 Anyway we can now fully manage the Head's life-cycle from the CLI.
 
+One point to consider for the future: it may be useful to have an event (node output) to clearly demarcate historical events from what is happening in the head now.
+
 ## 27 - 05 - 2022
 
 Pair programming session to sketch the CLI to communicating with the Node WS API. At present it just dumps all the output from the Node and can issue the `Init` command.
