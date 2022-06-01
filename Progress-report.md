@@ -3,6 +3,7 @@
 ## 30 - 05 - 2022
 
 Add support for `Abort`, `Commit`, `Close`, and the new `Fanout` command.
+
 `Close` (and `Fanout` after hydra-node update) started failing with
 
 ```
