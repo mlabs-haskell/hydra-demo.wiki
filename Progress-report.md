@@ -11,7 +11,7 @@ Add support for `Abort`, `Commit`, `Close`, and the new `Fanout` command.
 
 It may have something to do with our privnet set-up - needs further investigation.
 
-Anyway we can now fully manage the Node's life-cycle from the CLI.
+Anyway we can now fully manage the Head's life-cycle from the CLI.
 
 ## 27 - 05 - 2022
 
