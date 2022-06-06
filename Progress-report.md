@@ -1,5 +1,21 @@
 # May 2022
 
+## 03 - 06 - 2022
+
+Detailed plan of state tracking implementation:
+* decode UTxO from HeadIsOpen and SnapshotConfirmed events
+* add UTxO tracking
+* use UTxO data to fill in "bet" and "claim" command parameters
+* automatically generate salt for "bet" and remember it for later potential claim
+* watch for "bet" tx from another player
+* modify "claim" to just accept the salt and the gesture from another player
+and combine it with all of the previously collected data
+* (possibly) after observing "bet" from another player:
+  * automatically reveal our salt and gesture through the metadata of a dummy tx,
+  * watch for a similar dummy tx from another player
+  * issue claim automatically
+ 
+
 ## 01 - 06 - 2022
 
 Raw versions of `claim` and `bet` commands.
