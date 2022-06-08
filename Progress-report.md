@@ -1,5 +1,14 @@
 # May 2022
 
+## 08 - 06 - 2022
+
+Opened following issues:
+
+- We currently have an issue when issuing fanout, the node reports an L1 failure. https://github.com/input-output-hk/hydra-poc/issues/388 
+- Validator errors inside the head are encoded, and its not easy to debug issues with txs. https://github.com/input-output-hk/hydra-poc/issues/389
+- How do we e.g. resolve datum hashes, we need tools like chain-index to be able to work on the head. First steps to support that outlined in https://github.com/input-output-hk/hydra-poc/issues/379
+- Clarification about hydra-node params https://github.com/input-output-hk/hydra-poc/issues/390
+
 ## 03 - 06 - 2022
 
 Detailed plan of state tracking implementation:
