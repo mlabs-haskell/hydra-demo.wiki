@@ -17,3 +17,9 @@ In this example a contract that is only meant to run inside a hydra head could d
 Another potential blocker is the lack of tools like chain-index or oura inside a head. Because of this DApp developers might have to re-implement some functionalities they have taken for granted before.
 One example of this, deriving from the lack of chain-index, is the fact that a DApp should keep it's own DatumCache around, by maintaining a map of `DatumHash` to `Datum` around that it updates every time it sees a transaction appear in the head, and that transaction is then confirmed in snapshot.
 This adds quite a bit of extra complexity, however this functionality could relatively easy be implemented in a separate module that is then shared between DApps.
+
+## Validation errors inside the head are encoded
+
+This is a minor pain point, as there is an available workaround, but errors thrown by a validator or minting policy inside the head, currently need to be manually decoded (this can be done by using `debugPlutus` from `Cardano.Ledger.Alonzo.TxInfo`).
+Having the errors reported in human-readable form would greatly improve the experience of developing the contract inside the head.
+
