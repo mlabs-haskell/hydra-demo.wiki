@@ -39,3 +39,14 @@ One other consideration, which is somewhat tied to this, is that having to imple
 In the RPS game we ended up having a handful of functions, one for each state of the head, and each one of them has to deal with messages coming from the hydra nodes, or user inputs in a different way. The end result is similar to a state machine, where the legal and available transitions depend on the current state the head is in.
 
 It is unclear if the state-machine model is inherent in applications building on hydra, or if through abstracting away some of the head management, developers could focus only on the behaviour of their application once the head is open and properly initialised. Either way, some common tools could help developers in dealing with this kind of issue.
+
+# Issues
+
+This is a list of issues that were opened against the main hydra repo during development of this project:
+
+Opened following issues:
+
+- We currently have an issue when issuing fanout, the node reports an L1 failure. https://github.com/input-output-hk/hydra-poc/issues/388 
+- Validator errors inside the head are encoded, and its not easy to debug issues with txs. https://github.com/input-output-hk/hydra-poc/issues/389
+- How do we e.g. resolve datum hashes, we need tools like chain-index to be able to work on the head. First steps to support that outlined in https://github.com/input-output-hk/hydra-poc/issues/379
+- Clarification about hydra-node params https://github.com/input-output-hk/hydra-poc/issues/390
